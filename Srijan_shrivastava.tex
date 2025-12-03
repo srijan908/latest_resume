@@ -1,0 +1,170 @@
+\documentclass[letterpaper,11pt]{article}
+
+\centering
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[pdftex]{hyperref}
+\usepackage{fancyhdr}
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% % Adjust margins
+\addtolength{\oddsidemargin}{-0.500in}
+\addtolength{\evensidemargin}{-0.375in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item\small{
+    \textbf{#1}{: #2 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item[]
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      {\small#3} & {\small #4} \\
+    \end{tabular*}\vspace{-5pt}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+\renewcommand{\labelitemii}{$\circ$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\begin{document}
+\centering
+
+%----------HEADING-----------------
+\begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
+    \href{https://www.linkedin.com/in/srijan-shrivastava998/}{\textbf{\Large Srijan Shrivastava}} &
+    \href{mailto:srijanshrivastava908@gmail.com}{srijanshrivastava908@gmail.com} \ $|$ \ +91-9425893260 \\
+\end{tabular*}
+
+%-----------SUMMARY-----------------
+\section{\textbf{Summary}}
+  \resumeSubHeadingListStart
+    \item[]{Results-driven Software Engineer with 3+ years of experience building scalable, high-performance backend systems using Java, Spring Boot, and modern cloud technologies (AWS, GCP, Azure). Proven track record in designing microservices architectures, optimizing data pipelines, and driving efficiency in distributed environments. \href{https://www.credly.com/badges/88315ab1-6fcf-4e7a-930a-1442d42cd7e5/public_url}{\textbf{AWS Certified Developer – Associate.}}}
+  \resumeSubHeadingListEnd
+
+%--------PROGRAMMING SKILLS------------
+\section{\textbf{Skills}}
+ \resumeSubHeadingListStart
+    \item {
+        \textbf{Technologies}{: Spring Boot, Node.js, GraphQL}
+        \hfill
+        \textbf{Languages}{: Java, Python, Scala, Javascript}
+    }
+   \item {
+        \textbf{DBMS}{: MongoDB, PostgreSQL, MySQL}
+        \hfill
+        \textbf{Cloud Stack}{: Docker, AWS, GCP, Kafka, Azure}
+   }
+ \resumeSubHeadingListEnd
+
+%-----------EXPERIENCE-----------------
+\section{\textbf{Experience}}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {JPMorganChase}{Bangalore, India}
+      {Software Engineer II}{Jan 2025 - Present}
+      \resumeItemListStart
+        \resumeItem{Distributed Systems}
+          {Developed and maintained large-scale, mission-critical microservices supporting credit card payment journeys for over \textbf{50 million} Chase customers, ensuring high availability, robust idempotency, and seamless scalability in a dynamic production environment.}
+        \resumeItem{Scalable Data Ingestion}
+          {Built a scalable data pipeline handling \textbf{200+} transactions per second, leveraging Kafka, AWS Data Lake, and Snowflake for real-time analytics and warehousing.}
+        \resumeItem{Comprehensive Testing Strategy}
+          {Ensured robust quality and reliability for Spring Boot microservices by rigorously applying a 12-step testing process encompassing unit, component, contract, acceptance, and other critical test stages throughout the development lifecycle.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {NCR Voyix}{Hyderabad, India}
+      {Software Engineer I}{July 2022 - Dec 2024}
+      \resumeItemListStart
+        \resumeItem{Pub/Sub Architecture}
+          {Implemented pub/sub architecture on Google Cloud Platform for seamless service consumption. Configured the microservices architecture in the Google cloud with minimal delays to relay information to multiple subscribers.}
+        \resumeItem{Database Tuning}
+          {Optimized MongoDB index sizes by up to \textbf{60\%} through thorough analysis and restructuring. Managed index modifications and data migration for improved efficiency.}
+        \resumeItem{Performance Optimization}
+          {Accelerated performance of multiple APIs by up to \textbf{80\%} by analyzing workflows and logical shortcomings. Optimized database queries which were degrading the response times of the APIs.}
+        \resumeItem{Server-less Deployments}
+          {Developed several kinds of trigger-based workflows to fulfill batch processing needs and have event-driven resources utilizing server-less deployments on GCP and Azure, optimizing scalability and resource utilization.}
+        \resumeItem{Performance Testing}
+          {Utilized Gatling to develop Scala scripts for performance testing of APIs. Further utilised Blazemeter to mimic and gauge the performance of APIs in production workloads.}
+        \resumeItem{GraphQL}
+          {Contributed to development and maintenance of GraphQL service. Further developed and designed a Spring Boot service facilitating communication and consumption of GraphQL APIs.}
+        \resumeItem{Migration to Spring GraphQL}
+          {Spearheaded the transition from a TypeScript Apollo GraphQL server to Spring GraphQL, playing a major role in designing and implementing the necessary codebase.}
+        \resumeItem{Cost Analysis}
+          {Utilized Pandas and Azure management SDKs to collect and analyze cost reports; classify cloud expenditure under each customer and identify wasteful resources consuming costs.}  
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+
+%-----------ACHIEVEMENTS-----------------
+\section{\textbf{Publications \& Achievements}}
+  \resumeSubHeadingListStart
+    \resumeSubItem{\href{https://doi.org/10.1007/978-981-97-0037-0_3}{A Benchmarking Investigation of Evolutionary Algorithms to Resolve the COVID Sample Collection Problem}}
+      {Wadhwani, A., Jain, A., \textbf{Srivastava, S.}, Jaiswal, V., Suman, P., & Mal, S. (2024). Published in: \textit{Data Engineering and Applications. IDEA 2022. Lecture Notes in Electrical Engineering, vol 1146}. Springer, Singapore.}
+    \resumeSubItem{\href{https://leetcode.com/u/srijanshrivastava998/}{LeetCode Knight}}
+      {Top \textbf{3\%} contest rating on LeetCode among 800,000 users achieving Knight Level.}
+%     \resumeSubItem{Mac Setup}
+%       {Book that gives step by step instructions on setting up developer environment on Mac OS.}
+  \resumeSubHeadingListEnd
+
+%-----------EDUCATION-----------------
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Vellore Institute of Technology}{Bhopal, India}
+      {Bachelor of Technology in Computer Science and Engineering;  CGPA: 8.5/10.0}{Aug 2018 -- June 2022}
+  \resumeSubHeadingListEnd
+
+% %-----------PROJECTS-----------------
+% \section{\textbf{Projects}}
+%   \resumeSubHeadingListStart
+%     \resumeSubItem{\href{https://github.com/srijan908/jwt_security}{Gateway Authenticator}}
+%       {Built a project simulating Single Sign-On (SSO) authentication using JWT tokens.}
+%     \resumeSubItem{\href{https://github.com/srijan908/onetoonechat}{Chat Room}}
+%       {chat application featuring end-to-end encryption using public and private key cryptography.}
+% %     \resumeSubItem{Mac Setup}
+% %       {Book that gives step by step instructions on setting up developer environment on Mac OS.}
+%   \resumeSubHeadingListEnd
+
+%
+
+%-------------------------------------------
+\end{document}
