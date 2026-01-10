@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2025.12.1)  1 DEC 2025 21:36
+This is pdfTeX, Version 3.141592653-2.6-1.40.25 (MiKTeX 24.1) (preloaded format=pdflatex 2025.12.1)  10 JAN 2026 09:29
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -201,8 +201,7 @@ Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 File: l3backend-pdftex.def 2024-01-04 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count275
 \l__pdf_internal_box=\box53
-)
-No file Srijan_shrivastava.aux.
+) (Srijan_shrivastava.aux)
 \openout1 = `Srijan_shrivastava.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 67.
@@ -223,7 +222,7 @@ LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 67.
 LaTeX Font Info:    ... okay on input line 67.
 LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 67.
 LaTeX Font Info:    ... okay on input line 67.
-(C:\Users\srija\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
+ (C:\Users\srija\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count276
 \scratchdimen=\dimen151
@@ -238,6 +237,7 @@ LaTeX Font Info:    ... okay on input line 67.
 \everyMPtoPDFconversion=\toks25
 )
 Package hyperref Info: Link coloring OFF on input line 67.
+ (Srijan_shrivastava.out) (Srijan_shrivastava.out)
 \@outlinefile=\write3
 \openout3 = `Srijan_shrivastava.out'.
 
@@ -259,18 +259,6 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <7> on input line 108.
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <5> on input line 108.
-c:/Users/srija/OneDrive/Documents/latest_resume/Srijan_shrivastava.tex:141: Misplaced alignment tab character &.
-<argument> ...tava, S.}, Jaiswal, V., Suman, P., &
-                                                   Mal, S. (2024). Published...
-l.141 ...neering, vol 1146}. Springer, Singapore.}
-                                                  
-I can't figure out why you would want to use a tab mark
-here. If you just want an ampersand, the remedy is
-simple: Just type `I\&' now. But if some right brace
-up above has ended a previous alignment prematurely,
-you're probably due for more error messages, and you
-might try typing `S' now just to see what is salvageable.
-
 
 Package fancyhdr Warning: \footskip is too small (0.0pt): 
 (fancyhdr)                Make it at least 4.08003pt, for example:
@@ -287,27 +275,21 @@ L3 programming layer <2024-01-04>
 
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
-
-Package rerunfilecheck Warning: File `Srijan_shrivastava.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `Srijan_shrivastava.out':
-(rerunfilecheck)             Before: <no file>
-(rerunfilecheck)             After:  C0E7B33143746853895BEB4AA4529E01;519.
+Package rerunfilecheck Info: File `Srijan_shrivastava.out' has not changed.
+(rerunfilecheck)             Checksum: 79EB198998032252BC1C3A27A639509C;529.
  ) 
 Here is how much of TeX's memory you used:
- 9626 strings out of 474486
- 151158 string characters out of 5743755
+ 9640 strings out of 474486
+ 151561 string characters out of 5743755
  1952542 words of memory out of 5000000
- 31812 multiletter control sequences out of 15000+600000
+ 31820 multiletter control sequences out of 15000+600000
  564298 words of font info for 60 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,11n,79p,575b,442s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,11n,79p,432b,442s stack positions out of 10000i,1000n,20000p,200000b,200000s
  <C:\Users\srija\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1000.pk> <C:\Users\srija\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\tcrm1095.pk><C:/Users/srija/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx10.pfb><C:/Users/srija/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/srija/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/srija/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/srija/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti10.pfb>
-Output written on Srijan_shrivastava.pdf (1 page, 94076 bytes).
+Output written on Srijan_shrivastava.pdf (1 page, 95330 bytes).
 PDF statistics:
- 59 PDF objects out of 1000 (max. 8388607)
+ 74 PDF objects out of 1000 (max. 8388607)
  7 named destinations out of 1000 (max. 500000)
- 1 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 41 words of extra memory for PDF output out of 10000 (max. 10000000)
 
